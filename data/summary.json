@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T02:59:40+00:00",
+ "generated_at": "2026-11-30T03:21:22+00:00",
  "points": [
   {
    "kind": "regime",
@@ -84,7 +84,7 @@
    "MSCI World (ETF-proxy)",
    "MSCI Emerging Markets (ETF-proxy)"
   ],
-  "latest_data_date": "2026-11-27",
+  "latest_data_date": "2026-11-30",
   "oldest_data_date": "2026-11-17"
  }
 }
