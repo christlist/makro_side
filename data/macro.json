@@ -15,23 +15,23 @@
    "error": null,
    "source": "FRED BAMLH0A0HYM2",
    "proxy": false,
-   "last_date": "2026-11-26",
-   "last_value": 3.77,
+   "last_date": "2026-11-27",
+   "last_value": 3.68,
    "stale": false,
    "age_days": 4,
-   "percentile_10y": 96.6,
+   "percentile_10y": 95.3,
    "level": "very_high",
-   "window_start": "2023-11-28",
+   "window_start": "2023-12-01",
    "window_years": 3.0,
-   "n_obs": 786,
+   "n_obs": 784,
    "bands": {
     "p10": 2.69,
     "p25": 2.8,
     "p50": 3.02,
     "p75": 3.23,
-    "p90": 3.47
+    "p90": 3.467
    },
-   "change_1w": 0.25,
+   "change_1w": -0.08,
    "change_kind": "abs",
    "series": [
     [
@@ -659,8 +659,8 @@
      3.76
     ],
     [
-     "2026-11-26",
-     3.77
+     "2026-11-27",
+     3.68
     ]
    ]
   },
@@ -679,15 +679,15 @@
    "error": null,
    "source": "FRED BAMLC0A0CM",
    "proxy": false,
-   "last_date": "2026-11-26",
-   "last_value": 0.99,
+   "last_date": "2026-11-27",
+   "last_value": 0.97,
    "stale": false,
    "age_days": 4,
-   "percentile_10y": 87.4,
+   "percentile_10y": 84.4,
    "level": "high",
-   "window_start": "2023-11-28",
+   "window_start": "2023-12-01",
    "window_years": 3.0,
-   "n_obs": 785,
+   "n_obs": 783,
    "bands": {
     "p10": 0.76,
     "p25": 0.8,
@@ -695,7 +695,7 @@
     "p75": 0.93,
     "p90": 1.01
    },
-   "change_1w": 0.05,
+   "change_1w": -0.01,
    "change_kind": "abs",
    "series": [
     [
@@ -1323,8 +1323,8 @@
      0.98
     ],
     [
-     "2026-11-26",
-     0.99
+     "2026-11-27",
+     0.97
     ]
    ]
   },
@@ -1343,29 +1343,25 @@
    "error": null,
    "source": "FRED T10Y2Y",
    "proxy": false,
-   "last_date": "2026-11-27",
-   "last_value": 0.25,
+   "last_date": "2026-11-30",
+   "last_value": 0.19,
    "stale": false,
-   "age_days": 3,
-   "percentile_10y": 39.7,
+   "age_days": 1,
+   "percentile_10y": 33.4,
    "level": "normal",
-   "window_start": "2016-11-28",
+   "window_start": "2016-12-01",
    "window_years": 10.0,
-   "n_obs": 2500,
+   "n_obs": 2498,
    "bands": {
     "p10": -0.45,
     "p25": 0.09,
-    "p50": 0.37,
+    "p50": 0.36,
     "p75": 0.64,
     "p90": 1.08
    },
-   "change_1w": -0.04,
+   "change_1w": -0.1,
    "change_kind": "abs",
    "series": [
-    [
-     "2016-12-16",
-     1.32
-    ],
     [
      "2016-12-23",
      1.33
@@ -3441,6 +3437,10 @@
     [
      "2026-11-27",
      0.25
+    ],
+    [
+     "2026-11-30",
+     0.19
     ]
    ]
   },
@@ -3459,15 +3459,15 @@
    "error": null,
    "source": "FRED DGS10",
    "proxy": false,
-   "last_date": "2026-11-25",
-   "last_value": 4.85,
+   "last_date": "2026-11-27",
+   "last_value": 4.94,
    "stale": false,
-   "age_days": 5,
-   "percentile_10y": 97.6,
+   "age_days": 4,
+   "percentile_10y": 98.2,
    "level": "very_high",
    "window_start": "2016-11-28",
    "window_years": 10.0,
-   "n_obs": 2499,
+   "n_obs": 2500,
    "bands": {
     "p10": 1.25,
     "p25": 1.9,
@@ -3475,7 +3475,7 @@
     "p75": 4.17,
     "p90": 4.46
    },
-   "change_1w": -0.22,
+   "change_1w": 0.02,
    "change_kind": "abs",
    "series": [
     [
@@ -5555,8 +5555,8 @@
      4.92
     ],
     [
-     "2026-11-25",
-     4.85
+     "2026-11-27",
+     4.94
     ]
    ]
   },
@@ -5575,29 +5575,25 @@
    "error": null,
    "source": "FRED DTWEXBGS",
    "proxy": false,
-   "last_date": "2026-11-20",
-   "last_value": 123.5978,
+   "last_date": "2026-11-27",
+   "last_value": 123.9881,
    "stale": false,
-   "age_days": 10,
-   "percentile_10y": 90.6,
+   "age_days": 4,
+   "percentile_10y": 92.2,
    "level": "very_high",
-   "window_start": "2016-11-21",
+   "window_start": "2016-11-28",
    "window_years": 10.0,
    "n_obs": 2495,
    "bands": {
     "p10": 111.5867,
     "p25": 114.4828,
-    "p50": 117.8767,
-    "p75": 121.0359,
-    "p90": 123.4732
+    "p50": 117.8938,
+    "p75": 121.0405,
+    "p90": 123.5155
    },
-   "change_1w": 0.7725,
+   "change_1w": 0.3158,
    "change_kind": "pct",
    "series": [
-    [
-     "2016-12-09",
-     117.2834
-    ],
     [
      "2016-12-16",
      118.3584
@@ -7673,6 +7669,10 @@
     [
      "2026-11-20",
      123.5978
+    ],
+    [
+     "2026-11-27",
+     123.9881
     ]
    ]
   },
@@ -7694,7 +7694,7 @@
    "last_date": "2026-11-24",
    "last_value": 82.24,
    "stale": false,
-   "age_days": 6,
+   "age_days": 7,
    "percentile_10y": 81.1,
    "level": "high",
    "window_start": "2016-11-25",
@@ -9794,6 +9794,6 @@
   }
  },
  "group": "macro",
- "generated_at": "2026-11-30T03:20:59+00:00",
+ "generated_at": "2026-12-01T10:44:37+00:00",
  "missing": []
 }
