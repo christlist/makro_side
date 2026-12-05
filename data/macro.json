@@ -15,13 +15,13 @@
    "error": null,
    "source": "FRED BAMLH0A0HYM2",
    "proxy": false,
-   "last_date": "2026-12-02",
+   "last_date": "2026-12-03",
    "last_value": 3.48,
    "stale": false,
    "age_days": 2,
-   "percentile_10y": 90.4,
+   "percentile_10y": 90.5,
    "level": "very_high",
-   "window_start": "2023-12-04",
+   "window_start": "2023-12-05",
    "window_years": 3.0,
    "n_obs": 786,
    "bands": {
@@ -659,7 +659,7 @@
      3.68
     ],
     [
-     "2026-12-02",
+     "2026-12-03",
      3.48
     ]
    ]
@@ -679,13 +679,13 @@
    "error": null,
    "source": "FRED BAMLC0A0CM",
    "proxy": false,
-   "last_date": "2026-12-02",
-   "last_value": 0.94,
+   "last_date": "2026-12-03",
+   "last_value": 0.93,
    "stale": false,
    "age_days": 2,
-   "percentile_10y": 77.8,
-   "level": "high",
-   "window_start": "2023-12-04",
+   "percentile_10y": 74.8,
+   "level": "normal",
+   "window_start": "2023-12-05",
    "window_years": 3.0,
    "n_obs": 785,
    "bands": {
@@ -693,9 +693,9 @@
     "p25": 0.8,
     "p50": 0.84,
     "p75": 0.93,
-    "p90": 1.006
+    "p90": 1.0
    },
-   "change_1w": -0.05,
+   "change_1w": -0.06,
    "change_kind": "abs",
    "series": [
     [
@@ -1323,8 +1323,8 @@
      0.97
     ],
     [
-     "2026-12-02",
-     0.94
+     "2026-12-03",
+     0.93
     ]
    ]
   },
@@ -1343,7 +1343,7 @@
    "error": null,
    "source": "FRED T10Y2Y",
    "proxy": false,
-   "last_date": "2026-12-03",
+   "last_date": "2026-12-04",
    "last_value": 0.22,
    "stale": false,
    "age_days": 1,
@@ -1351,7 +1351,7 @@
    "level": "normal",
    "window_start": "2016-12-05",
    "window_years": 10.0,
-   "n_obs": 2499,
+   "n_obs": 2500,
    "bands": {
     "p10": -0.45,
     "p25": 0.09,
@@ -1359,7 +1359,7 @@
     "p75": 0.64,
     "p90": 1.08
    },
-   "change_1w": -0.02,
+   "change_1w": -0.03,
    "change_kind": "abs",
    "series": [
     [
@@ -3439,7 +3439,7 @@
      0.25
     ],
     [
-     "2026-12-03",
+     "2026-12-04",
      0.22
     ]
    ]
@@ -3459,23 +3459,23 @@
    "error": null,
    "source": "FRED DGS10",
    "proxy": false,
-   "last_date": "2026-12-02",
-   "last_value": 5.07,
+   "last_date": "2026-12-03",
+   "last_value": 5.08,
    "stale": false,
    "age_days": 2,
    "percentile_10y": 99.0,
    "level": "very_high",
    "window_start": "2016-12-05",
    "window_years": 10.0,
-   "n_obs": 2498,
+   "n_obs": 2499,
    "bands": {
     "p10": 1.25,
     "p25": 1.9,
     "p50": 2.89,
     "p75": 4.17,
-    "p90": 4.46
+    "p90": 4.462
    },
-   "change_1w": 0.22,
+   "change_1w": 0.23,
    "change_kind": "abs",
    "series": [
     [
@@ -5555,8 +5555,8 @@
      4.94
     ],
     [
-     "2026-12-02",
-     5.07
+     "2026-12-03",
+     5.08
     ]
    ]
   },
@@ -5578,7 +5578,7 @@
    "last_date": "2026-11-27",
    "last_value": 123.9881,
    "stale": false,
-   "age_days": 7,
+   "age_days": 8,
    "percentile_10y": 92.2,
    "level": "very_high",
    "window_start": "2016-11-28",
@@ -7694,7 +7694,7 @@
    "last_date": "2026-12-01",
    "last_value": 86.72,
    "stale": false,
-   "age_days": 3,
+   "age_days": 4,
    "percentile_10y": 86.4,
    "level": "high",
    "window_start": "2016-12-02",
@@ -9794,6 +9794,6 @@
   }
  },
  "group": "macro",
- "generated_at": "2026-12-04T05:07:10+00:00",
+ "generated_at": "2026-12-05T03:34:37+00:00",
  "missing": []
 }
