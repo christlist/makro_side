@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-09T06:39:30+00:00",
+ "generated_at": "2026-12-10T10:20:54+00:00",
  "points": [
   {
    "kind": "regime",
-   "text": "Regimet er stress. Snittet av stress-persentilene er 86 av 100, og 0 av 6 indikatorer er grønne."
+   "text": "Regimet er stress. Snittet av stress-persentilene er 83 av 100, og 0 av 6 indikatorer er grønne."
   },
   {
    "kind": "mood",
-   "text": "Stemningen er ekstrem frykt (22 av 100, −5 poeng siste uke)."
+   "text": "Stemningen er ekstrem frykt (25 av 100, −3 poeng siste uke)."
   },
   {
    "kind": "unusual",
@@ -15,7 +15,7 @@
   },
   {
    "kind": "equities",
-   "text": "S&P 500 har gitt −1,6 % siste måned og ligger 1,5 % under 200 dagers snitt. 8 av 11 sektorer ligger over 200 dagers snitt."
+   "text": "S&P 500 har gitt −3,9 % siste måned og ligger 1,6 % under 200 dagers snitt. 8 av 11 sektorer ligger over 200 dagers snitt."
   }
  ],
  "unusual": [
@@ -26,18 +26,18 @@
    "value": 5.01,
    "decimals": 2,
    "unit": "prosent",
-   "last_date": "2026-12-07",
+   "last_date": "2026-12-08",
    "direction": "high",
    "window_years": 10.0
   },
   {
    "id": "hy_oas",
    "name": "Høyavkastningsspread (HY OAS)",
-   "percentile": 95.2,
-   "value": 3.63,
+   "percentile": 94.6,
+   "value": 3.6,
    "decimals": 2,
    "unit": "prosentpoeng",
-   "last_date": "2026-12-07",
+   "last_date": "2026-12-08",
    "direction": "high",
    "window_years": 3.0
   },
@@ -55,13 +55,13 @@
  ],
  "regime": {
   "state": "stress",
-  "mean_stress": 85.8,
+  "mean_stress": 83.4,
   "status": "ok"
  },
  "mood": {
-  "score": 22.0,
+  "score": 25.0,
   "label": "extreme_fear",
-  "change_1w": -4.8,
+  "change_1w": -2.6,
   "status": "ok"
  },
  "health": {
@@ -73,7 +73,7 @@
    "MSCI World (ETF-proxy)",
    "MSCI Emerging Markets (ETF-proxy)"
   ],
-  "latest_data_date": "2026-12-09",
+  "latest_data_date": "2026-12-10",
   "oldest_data_date": "2026-12-01"
  }
 }

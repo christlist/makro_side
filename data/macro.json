@@ -15,23 +15,23 @@
    "error": null,
    "source": "FRED BAMLH0A0HYM2",
    "proxy": false,
-   "last_date": "2026-12-07",
-   "last_value": 3.63,
+   "last_date": "2026-12-08",
+   "last_value": 3.6,
    "stale": false,
    "age_days": 2,
-   "percentile_10y": 95.2,
+   "percentile_10y": 94.6,
    "level": "very_high",
    "window_start": "2023-12-11",
    "window_years": 3.0,
-   "n_obs": 784,
+   "n_obs": 785,
    "bands": {
     "p10": 2.69,
     "p25": 2.8,
     "p50": 3.02,
     "p75": 3.23,
-    "p90": 3.467
+    "p90": 3.47
    },
-   "change_1w": 0.03,
+   "change_1w": 0.09,
    "change_kind": "abs",
    "series": [
     [
@@ -659,8 +659,8 @@
      3.55
     ],
     [
-     "2026-12-07",
-     3.63
+     "2026-12-08",
+     3.6
     ]
    ]
   },
@@ -679,15 +679,15 @@
    "error": null,
    "source": "FRED BAMLC0A0CM",
    "proxy": false,
-   "last_date": "2026-12-07",
-   "last_value": 0.96,
+   "last_date": "2026-12-08",
+   "last_value": 0.95,
    "stale": false,
    "age_days": 2,
-   "percentile_10y": 82.6,
+   "percentile_10y": 80.0,
    "level": "high",
    "window_start": "2023-12-11",
    "window_years": 3.0,
-   "n_obs": 783,
+   "n_obs": 784,
    "bands": {
     "p10": 0.76,
     "p25": 0.8,
@@ -1323,8 +1323,8 @@
      0.94
     ],
     [
-     "2026-12-07",
-     0.96
+     "2026-12-08",
+     0.95
     ]
    ]
   },
@@ -1343,13 +1343,13 @@
    "error": null,
    "source": "FRED T10Y2Y",
    "proxy": false,
-   "last_date": "2026-12-08",
-   "last_value": 0.18,
+   "last_date": "2026-12-09",
+   "last_value": 0.14,
    "stale": false,
    "age_days": 1,
-   "percentile_10y": 32.1,
+   "percentile_10y": 27.2,
    "level": "normal",
-   "window_start": "2016-12-09",
+   "window_start": "2016-12-12",
    "window_years": 10.0,
    "n_obs": 2498,
    "bands": {
@@ -1359,7 +1359,7 @@
     "p75": 0.63,
     "p90": 1.07
    },
-   "change_1w": -0.04,
+   "change_1w": -0.07,
    "change_kind": "abs",
    "series": [
     [
@@ -3439,8 +3439,8 @@
      0.22
     ],
     [
-     "2026-12-08",
-     0.18
+     "2026-12-09",
+     0.14
     ]
    ]
   },
@@ -3459,13 +3459,13 @@
    "error": null,
    "source": "FRED DGS10",
    "proxy": false,
-   "last_date": "2026-12-07",
+   "last_date": "2026-12-08",
    "last_value": 5.01,
    "stale": false,
    "age_days": 2,
    "percentile_10y": 98.7,
    "level": "very_high",
-   "window_start": "2016-12-08",
+   "window_start": "2016-12-09",
    "window_years": 10.0,
    "n_obs": 2498,
    "bands": {
@@ -3475,7 +3475,7 @@
     "p75": 4.17,
     "p90": 4.47
    },
-   "change_1w": 0.08,
+   "change_1w": -0.05,
    "change_kind": "abs",
    "series": [
     [
@@ -5555,7 +5555,7 @@
      5.01
     ],
     [
-     "2026-12-07",
+     "2026-12-08",
      5.01
     ]
    ]
@@ -5578,7 +5578,7 @@
    "last_date": "2026-12-04",
    "last_value": 124.5892,
    "stale": false,
-   "age_days": 5,
+   "age_days": 6,
    "percentile_10y": 93.4,
    "level": "very_high",
    "window_start": "2016-12-05",
@@ -7691,29 +7691,25 @@
    "error": null,
    "source": "FRED DCOILWTICO",
    "proxy": false,
-   "last_date": "2026-12-01",
-   "last_value": 86.72,
+   "last_date": "2026-12-08",
+   "last_value": 84.21,
    "stale": false,
-   "age_days": 8,
-   "percentile_10y": 86.4,
+   "age_days": 2,
+   "percentile_10y": 83.7,
    "level": "high",
-   "window_start": "2016-12-02",
+   "window_start": "2016-12-09",
    "window_years": 10.0,
    "n_obs": 2499,
    "bands": {
     "p10": 47.02,
-    "p25": 55.985,
-    "p50": 67.56,
-    "p75": 78.915,
+    "p25": 56.09,
+    "p50": 67.65,
+    "p75": 78.98,
     "p90": 91.584
    },
-   "change_1w": 5.4475,
+   "change_1w": -2.8944,
    "change_kind": "pct",
    "series": [
-    [
-     "2016-12-23",
-     52.01
-    ],
     [
      "2016-12-30",
      53.75
@@ -9787,13 +9783,17 @@
      83.44
     ],
     [
-     "2026-12-01",
-     86.72
+     "2026-12-04",
+     85.15
+    ],
+    [
+     "2026-12-08",
+     84.21
     ]
    ]
   }
  },
  "group": "macro",
- "generated_at": "2026-12-09T06:39:16+00:00",
+ "generated_at": "2026-12-10T10:20:24+00:00",
  "missing": []
 }
