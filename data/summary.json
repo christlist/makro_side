@@ -1,45 +1,60 @@
 {
- "generated_at": "2026-12-10T10:20:54+00:00",
+ "generated_at": "2026-12-11T11:34:29+00:00",
  "points": [
   {
    "kind": "regime",
-   "text": "Regimet er stress. Snittet av stress-persentilene er 83 av 100, og 0 av 6 indikatorer er grønne."
+   "text": "Regimet er stress. Snittet av stress-persentilene er 90 av 100, og 0 av 6 indikatorer er grønne."
   },
   {
    "kind": "mood",
-   "text": "Stemningen er ekstrem frykt (25 av 100, −3 poeng siste uke)."
+   "text": "Stemningen er ekstrem frykt (17 av 100, −9 poeng siste uke)."
   },
   {
    "kind": "unusual",
-   "text": "Utenfor normalområdet: uvanlig høyt: 10 års statsrente (USA) (persentil 99), Høyavkastningsspread (HY OAS) (persentil 95), Bred dollarindeks (persentil 93)."
+   "text": "Utenfor normalområdet: uvanlig høyt: 10 års statsrente (USA) (persentil 98), Høyavkastningsspread (HY OAS) (persentil 95), VIX / VIX3M (persentil 94), Bred dollarindeks (persentil 93)."
+  },
+  {
+   "kind": "term",
+   "text": "VIX-termstrukturen er invertert: markedet priser inn mer uro på kort sikt enn lenger frem."
   },
   {
    "kind": "equities",
-   "text": "S&P 500 har gitt −3,9 % siste måned og ligger 1,6 % under 200 dagers snitt. 8 av 11 sektorer ligger over 200 dagers snitt."
+   "text": "S&P 500 har gitt −6,3 % siste måned og ligger 4,4 % under 200 dagers snitt. 5 av 11 sektorer ligger over 200 dagers snitt."
   }
  ],
  "unusual": [
   {
    "id": "dgs10",
    "name": "10 års statsrente (USA)",
-   "percentile": 98.7,
-   "value": 5.01,
+   "percentile": 97.7,
+   "value": 4.92,
    "decimals": 2,
    "unit": "prosent",
-   "last_date": "2026-12-08",
+   "last_date": "2026-12-09",
    "direction": "high",
    "window_years": 10.0
   },
   {
    "id": "hy_oas",
    "name": "Høyavkastningsspread (HY OAS)",
-   "percentile": 94.6,
-   "value": 3.6,
+   "percentile": 95.4,
+   "value": 3.65,
    "decimals": 2,
    "unit": "prosentpoeng",
-   "last_date": "2026-12-08",
+   "last_date": "2026-12-09",
    "direction": "high",
    "window_years": 3.0
+  },
+  {
+   "id": "vix_vix3m",
+   "name": "VIX / VIX3M",
+   "percentile": 94.4,
+   "value": 1.0155,
+   "decimals": 3,
+   "unit": "forhold",
+   "last_date": "2026-12-10",
+   "direction": "high",
+   "window_years": 10.0
   },
   {
    "id": "usd",
@@ -55,13 +70,13 @@
  ],
  "regime": {
   "state": "stress",
-  "mean_stress": 83.4,
+  "mean_stress": 90.4,
   "status": "ok"
  },
  "mood": {
-  "score": 25.0,
+  "score": 16.6,
   "label": "extreme_fear",
-  "change_1w": -2.6,
+  "change_1w": -8.6,
   "status": "ok"
  },
  "health": {
@@ -73,7 +88,7 @@
    "MSCI World (ETF-proxy)",
    "MSCI Emerging Markets (ETF-proxy)"
   ],
-  "latest_data_date": "2026-12-10",
+  "latest_data_date": "2026-12-11",
   "oldest_data_date": "2026-12-01"
  }
 }

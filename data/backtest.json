@@ -14,8 +14,8 @@
  "sample": {
   "n_sectors": 11,
   "n_weeks": 156,
-  "start": "2023-12-20",
-  "end": "2026-12-09",
+  "start": "2023-12-21",
+  "end": "2026-12-10",
   "regime_weeks": {
    "calm": 115,
    "elevated": 22,
@@ -27,61 +27,61 @@
    "id": "A",
    "label": "Stemning under 35 (frykt)",
    "description": "Sektoren har lav stemning.",
-   "n_weeks": 117,
+   "n_weeks": 116,
    "status": "ok",
-   "mean_rel": 3.0,
-   "phase_mean": 2.99,
-   "phase_min": 0.78,
-   "phase_max": 5.11,
+   "mean_rel": 3.09,
+   "phase_mean": 3.08,
+   "phase_min": 1.56,
+   "phase_max": 4.28,
    "phase_n": 9,
-   "boot_lo": 2.17,
-   "boot_hi": 4.2,
-   "hit_rate": 76.1
+   "boot_lo": 2.11,
+   "boot_hi": 4.44,
+   "hit_rate": 76.7
   },
   {
    "id": "B",
    "label": "A og regimet ikke i stress",
    "description": "Frykt i sektoren når samlet regime ikke er stress.",
-   "n_weeks": 103,
+   "n_weeks": 102,
    "status": "ok",
-   "mean_rel": 2.92,
-   "phase_mean": 2.89,
-   "phase_min": 0.71,
-   "phase_max": 5.4,
+   "mean_rel": 2.98,
+   "phase_mean": 2.93,
+   "phase_min": 1.35,
+   "phase_max": 4.21,
    "phase_n": 8,
-   "boot_lo": 2.11,
-   "boot_hi": 4.18,
-   "hit_rate": 73.8
+   "boot_lo": 1.96,
+   "boot_hi": 4.43,
+   "hit_rate": 74.5
   },
   {
    "id": "C",
    "label": "A og stigende stemning (4 uker)",
    "description": "Frykt i sektoren, men stemningen har steget siste uker.",
-   "n_weeks": 51,
+   "n_weeks": 44,
    "status": "ok",
-   "mean_rel": 5.91,
-   "phase_mean": 6.12,
-   "phase_min": 0.06,
-   "phase_max": 14.89,
-   "phase_n": 5,
-   "boot_lo": 3.66,
-   "boot_hi": 10.29,
-   "hit_rate": 78.4
+   "mean_rel": 5.97,
+   "phase_mean": 6.5,
+   "phase_min": -0.69,
+   "phase_max": 13.2,
+   "phase_n": 4,
+   "boot_lo": 3.41,
+   "boot_hi": 10.83,
+   "hit_rate": 70.5
   },
   {
    "id": "D",
    "label": "A, B og C",
    "description": "Alle tre vilkårene samtidig.",
-   "n_weeks": 46,
+   "n_weeks": 39,
    "status": "ok",
-   "mean_rel": 5.31,
-   "phase_mean": 5.76,
-   "phase_min": 0.06,
-   "phase_max": 14.89,
+   "mean_rel": 5.39,
+   "phase_mean": 6.28,
+   "phase_min": -0.69,
+   "phase_max": 11.64,
    "phase_n": 4,
-   "boot_lo": 3.23,
-   "boot_hi": 9.55,
-   "hit_rate": 76.1
+   "boot_lo": 3.11,
+   "boot_hi": 9.9,
+   "hit_rate": 66.7
   },
   {
    "id": "E",
@@ -102,52 +102,58 @@
    "id": "F",
    "label": "Stemning over 65 (grådighet)",
    "description": "Sektoren har høy stemning.",
-   "n_weeks": 126,
+   "n_weeks": 129,
    "status": "ok",
-   "mean_rel": -1.56,
-   "phase_mean": -1.71,
-   "phase_min": -7.27,
-   "phase_max": 1.49,
+   "mean_rel": -1.76,
+   "phase_mean": -1.8,
+   "phase_min": -6.26,
+   "phase_max": 0.76,
    "phase_n": 10,
-   "boot_lo": -2.65,
-   "boot_hi": -0.62,
-   "hit_rate": 38.9
+   "boot_lo": -2.87,
+   "boot_hi": -0.94,
+   "hit_rate": 33.3
   }
  ],
  "by_regime": [
   {
    "regime": "calm",
-   "n_weeks": 84,
-   "mean_rel": 2.82
+   "n_weeks": 83,
+   "mean_rel": 2.94
   },
   {
    "regime": "elevated",
    "n_weeks": 19,
-   "mean_rel": 3.39
+   "mean_rel": 3.18
   },
   {
    "regime": "stress",
    "n_weeks": 14,
-   "mean_rel": 3.57
+   "mean_rel": 3.9
   }
  ],
  "current": {
-  "ref_date": "2026-12-09",
+  "ref_date": "2026-12-10",
   "regime": "stress",
-  "regime_mean": 84.0,
+  "regime_mean": 90.8,
   "rules": {
    "A": [
     {
      "id": "xlk",
      "name": "Teknologi",
      "symbol": "XLK",
-     "score": 5.8
+     "score": 3.6
     },
     {
      "id": "xli",
      "name": "Industri",
      "symbol": "XLI",
-     "score": 31.7
+     "score": 22.3
+    },
+    {
+     "id": "xlb",
+     "name": "Materialer",
+     "symbol": "XLB",
+     "score": 31.2
     }
    ],
    "B": [],
@@ -156,7 +162,7 @@
      "id": "xli",
      "name": "Industri",
      "symbol": "XLI",
-     "score": 31.7
+     "score": 22.3
     }
    ],
    "D": [],
@@ -165,25 +171,24 @@
      "id": "xlk",
      "name": "Teknologi",
      "symbol": "XLK",
-     "score": 5.8
+     "score": 3.6
     },
     {
      "id": "xli",
      "name": "Industri",
      "symbol": "XLI",
-     "score": 31.7
+     "score": 22.3
+    },
+    {
+     "id": "xlb",
+     "name": "Materialer",
+     "symbol": "XLB",
+     "score": 31.2
     }
    ],
-   "F": [
-    {
-     "id": "xlp",
-     "name": "Dagligvarer",
-     "symbol": "XLP",
-     "score": 66.3
-    }
-   ]
+   "F": []
   }
  },
  "group": "backtest",
- "generated_at": "2026-12-10T10:20:54+00:00"
+ "generated_at": "2026-12-11T11:34:29+00:00"
 }
