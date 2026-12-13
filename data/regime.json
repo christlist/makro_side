@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:14:16+00:00",
+ "generated_at": "2026-12-13T09:38:39+00:00",
  "items": [
   {
    "id": "vix",
@@ -7,14 +7,14 @@
    "label": "VIX",
    "direction": "higher_is_stress",
    "status": "ok",
-   "value": 26.23,
+   "value": 23.25,
    "decimals": 2,
    "unit": "indekspunkter",
-   "last_date": "2026-12-10",
+   "last_date": "2026-12-11",
    "stale": false,
-   "percentile_10y": 88.0,
-   "stress_percentile": 88.0,
-   "change_1w": 7.77,
+   "percentile_10y": 80.8,
+   "stress_percentile": 80.8,
+   "change_1w": 1.58,
    "change_kind": "abs",
    "window_years": 10.0,
    "light": "red"
@@ -25,14 +25,14 @@
    "label": "VIX/VIX3M (termstruktur)",
    "direction": "higher_is_stress",
    "status": "ok",
-   "value": 1.0155,
+   "value": 0.96,
    "decimals": 3,
    "unit": "forhold",
-   "last_date": "2026-12-10",
+   "last_date": "2026-12-11",
    "stale": false,
-   "percentile_10y": 94.4,
-   "stress_percentile": 94.4,
-   "change_1w": 0.1066,
+   "percentile_10y": 82.4,
+   "stress_percentile": 82.4,
+   "change_1w": -0.0015,
    "change_kind": "abs",
    "window_years": 10.0,
    "light": "red"
@@ -126,6 +126,6 @@
  },
  "status": "ok",
  "state": "stress",
- "mean_stress": 91.5,
+ "mean_stress": 88.3,
  "error": null
 }

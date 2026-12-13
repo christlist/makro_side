@@ -61,7 +61,7 @@
    "status": "ok",
    "mean_rel": 5.51,
    "phase_mean": 5.69,
-   "phase_min": -0.43,
+   "phase_min": -0.44,
    "phase_max": 10.74,
    "phase_n": 4,
    "boot_lo": 2.22,
@@ -134,7 +134,7 @@
  "current": {
   "ref_date": "2026-12-11",
   "regime": "stress",
-  "regime_mean": 91.8,
+  "regime_mean": 88.9,
   "rules": {
    "A": [
     {
@@ -226,5 +226,5 @@
   }
  },
  "group": "backtest",
- "generated_at": "2026-12-11T23:14:47+00:00"
+ "generated_at": "2026-12-13T09:39:01+00:00"
 }

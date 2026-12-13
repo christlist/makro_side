@@ -15,23 +15,23 @@
    "error": null,
    "source": "CBOE VIX_History.csv",
    "proxy": false,
-   "last_date": "2026-12-10",
-   "last_value": 26.23,
+   "last_date": "2026-12-11",
+   "last_value": 23.25,
    "stale": false,
-   "age_days": 1,
-   "percentile_10y": 88.0,
+   "age_days": 2,
+   "percentile_10y": 80.8,
    "level": "high",
    "window_start": "2016-12-12",
    "window_years": 10.0,
-   "n_obs": 2547,
+   "n_obs": 2548,
    "bands": {
     "p10": 12.04,
-    "p25": 13.965,
-    "p50": 17.09,
+    "p25": 13.9675,
+    "p50": 17.095,
     "p75": 21.58,
-    "p90": 27.452
+    "p90": 27.449
    },
-   "change_1w": 7.77,
+   "change_1w": 1.58,
    "change_kind": "abs",
    "series": [
     [
@@ -2111,8 +2111,8 @@
      21.67
     ],
     [
-     "2026-12-10",
-     26.23
+     "2026-12-11",
+     23.25
     ]
    ]
   },
@@ -2134,7 +2134,7 @@
    "last_date": "2026-12-11",
    "last_value": 24.22,
    "stale": false,
-   "age_days": 0,
+   "age_days": 2,
    "percentile_10y": 76.7,
    "level": "high",
    "window_start": "2016-12-12",
@@ -4250,7 +4250,7 @@
    "last_date": "2026-12-11",
    "last_value": 106.25,
    "stale": false,
-   "age_days": 0,
+   "age_days": 2,
    "percentile_10y": 69.4,
    "level": "normal",
    "window_start": "2016-12-12",
@@ -6363,23 +6363,23 @@
    "error": null,
    "source": "CBOE SKEW_History.csv",
    "proxy": false,
-   "last_date": "2026-12-10",
-   "last_value": 140.11,
+   "last_date": "2026-12-11",
+   "last_value": 140.92,
    "stale": false,
-   "age_days": 1,
-   "percentile_10y": 59.8,
+   "age_days": 2,
+   "percentile_10y": 62.3,
    "level": "normal",
    "window_start": "2016-12-12",
    "window_years": 10.0,
-   "n_obs": 2509,
+   "n_obs": 2510,
    "bands": {
-    "p10": 119.978,
-    "p25": 127.42,
-    "p50": 137.16,
-    "p75": 145.09,
-    "p90": 152.242
+    "p10": 119.979,
+    "p25": 127.43,
+    "p50": 137.175,
+    "p75": 145.085,
+    "p90": 152.241
    },
-   "change_1w": -14.96,
+   "change_1w": -11.31,
    "change_kind": "abs",
    "series": [
     [
@@ -8459,8 +8459,8 @@
      152.23
     ],
     [
-     "2026-12-10",
-     140.11
+     "2026-12-11",
+     140.92
     ]
    ]
   },
@@ -8479,23 +8479,23 @@
    "error": null,
    "source": "Proxy: realisert vol 21d, yfinance ^STOXX50E",
    "proxy": true,
-   "last_date": "2026-12-10",
-   "last_value": 20.4973,
+   "last_date": "2026-12-11",
+   "last_value": 20.553,
    "stale": false,
-   "age_days": 1,
-   "percentile_10y": 82.5,
+   "age_days": 2,
+   "percentile_10y": 82.6,
    "level": "high",
    "window_start": "2016-12-12",
    "window_years": 10.0,
-   "n_obs": 2512,
+   "n_obs": 2513,
    "bands": {
-    "p10": 9.0031,
-    "p25": 11.0916,
-    "p50": 13.8438,
-    "p75": 18.1554,
-    "p90": 24.1517
+    "p10": 9.0047,
+    "p25": 11.0926,
+    "p50": 13.8463,
+    "p75": 18.1636,
+    "p90": 24.1513
    },
-   "change_1w": -1.3875,
+   "change_1w": -1.2769,
    "change_kind": "abs",
    "series": [
     [
@@ -10575,8 +10575,8 @@
      21.8299
     ],
     [
-     "2026-12-10",
-     20.4973
+     "2026-12-11",
+     20.553
     ]
    ],
    "proxy_reason": "VSTOXX (V2TX) utilgjengelig: yfinance ^V2TX: SourceError: yfinance ga ingen data for ^V2TX"
@@ -10596,23 +10596,23 @@
    "error": null,
    "source": "Beregnet: CBOE VIX_History.csv / CBOE VIX3M_History.csv",
    "proxy": false,
-   "last_date": "2026-12-10",
-   "last_value": 1.0155,
+   "last_date": "2026-12-11",
+   "last_value": 0.96,
    "stale": false,
-   "age_days": 1,
-   "percentile_10y": 94.4,
-   "level": "very_high",
+   "age_days": 2,
+   "percentile_10y": 82.4,
+   "level": "high",
    "window_start": "2016-12-12",
    "window_years": 10.0,
-   "n_obs": 2513,
+   "n_obs": 2514,
    "bands": {
     "p10": 0.807,
     "p25": 0.8375,
-    "p50": 0.8807,
+    "p50": 0.8808,
     "p75": 0.9391,
-    "p90": 0.9874
+    "p90": 0.9873
    },
-   "change_1w": 0.1066,
+   "change_1w": -0.0015,
    "change_kind": "abs",
    "series": [
     [
@@ -12692,15 +12692,15 @@
      0.9614
     ],
     [
-     "2026-12-10",
-     1.0155
+     "2026-12-11",
+     0.96
     ]
    ],
    "inversion_threshold": 1.0,
-   "inverted": true
+   "inverted": false
   }
  },
  "group": "volatility",
- "generated_at": "2026-12-11T23:13:16+00:00",
+ "generated_at": "2026-12-13T09:37:39+00:00",
  "missing": []
 }

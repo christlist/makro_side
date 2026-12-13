@@ -1,21 +1,17 @@
 {
- "generated_at": "2026-12-11T23:14:47+00:00",
+ "generated_at": "2026-12-13T09:39:01+00:00",
  "points": [
   {
    "kind": "regime",
-   "text": "Regimet er stress. Snittet av stress-persentilene er 92 av 100, og 0 av 6 indikatorer er grønne."
+   "text": "Regimet er stress. Snittet av stress-persentilene er 88 av 100, og 0 av 6 indikatorer er grønne."
   },
   {
    "kind": "mood",
-   "text": "Stemningen er ekstrem frykt (16 av 100, −6 poeng siste uke)."
+   "text": "Stemningen er ekstrem frykt (18 av 100, −5 poeng siste uke)."
   },
   {
    "kind": "unusual",
-   "text": "Utenfor normalområdet: uvanlig høyt: 10 års statsrente (USA) (persentil 98), Høyavkastningsspread (HY OAS) (persentil 97), VIX / VIX3M (persentil 94), Bred dollarindeks (persentil 93)."
-  },
-  {
-   "kind": "term",
-   "text": "VIX-termstrukturen er invertert: markedet priser inn mer uro på kort sikt enn lenger frem."
+   "text": "Utenfor normalområdet: uvanlig høyt: 10 års statsrente (USA) (persentil 98), Høyavkastningsspread (HY OAS) (persentil 97), Bred dollarindeks (persentil 93)."
   },
   {
    "kind": "equities",
@@ -46,17 +42,6 @@
    "window_years": 3.0
   },
   {
-   "id": "vix_vix3m",
-   "name": "VIX / VIX3M",
-   "percentile": 94.4,
-   "value": 1.0155,
-   "decimals": 3,
-   "unit": "forhold",
-   "last_date": "2026-12-10",
-   "direction": "high",
-   "window_years": 10.0
-  },
-  {
    "id": "usd",
    "name": "Bred dollarindeks",
    "percentile": 93.4,
@@ -70,13 +55,13 @@
  ],
  "regime": {
   "state": "stress",
-  "mean_stress": 91.5,
+  "mean_stress": 88.3,
   "status": "ok"
  },
  "mood": {
-  "score": 16.5,
+  "score": 18.2,
   "label": "extreme_fear",
-  "change_1w": -6.5,
+  "change_1w": -4.8,
   "status": "ok"
  },
  "health": {
