@@ -1,67 +1,67 @@
 {
- "generated_at": "2026-12-14T10:00:43+00:00",
+ "generated_at": "2026-12-15T01:19:01+00:00",
  "points": [
   {
    "kind": "regime",
-   "text": "Regimet er stress. Snittet av stress-persentilene er 88 av 100, og 0 av 6 indikatorer er grønne."
+   "text": "Regimet er stress. Snittet av stress-persentilene er 90 av 100, og 0 av 6 indikatorer er grønne."
   },
   {
    "kind": "mood",
-   "text": "Stemningen er ekstrem frykt (18 av 100, −5 poeng siste uke)."
+   "text": "Stemningen er ekstrem frykt (18 av 100, −3 poeng siste uke)."
   },
   {
    "kind": "unusual",
-   "text": "Utenfor normalområdet: uvanlig høyt: 10 års statsrente (USA) (persentil 98), Høyavkastningsspread (HY OAS) (persentil 97), Bred dollarindeks (persentil 93)."
+   "text": "Utenfor normalområdet: uvanlig høyt: Høyavkastningsspread (HY OAS) (persentil 98), 10 års statsrente (USA) (persentil 97), Bred dollarindeks (persentil 94)."
   },
   {
    "kind": "equities",
-   "text": "S&P 500 har gitt −7,3 % siste måned og ligger 4,2 % under 200 dagers snitt. 5 av 11 sektorer ligger over 200 dagers snitt."
+   "text": "S&P 500 har gitt −7,6 % siste måned og ligger 5,3 % under 200 dagers snitt. 5 av 11 sektorer ligger over 200 dagers snitt."
   }
  ],
  "unusual": [
   {
-   "id": "dgs10",
-   "name": "10 års statsrente (USA)",
-   "percentile": 97.8,
-   "value": 4.93,
-   "decimals": 2,
-   "unit": "prosent",
-   "last_date": "2026-12-10",
-   "direction": "high",
-   "window_years": 10.0
-  },
-  {
    "id": "hy_oas",
    "name": "Høyavkastningsspread (HY OAS)",
-   "percentile": 97.4,
-   "value": 3.76,
+   "percentile": 98.0,
+   "value": 3.8,
    "decimals": 2,
    "unit": "prosentpoeng",
-   "last_date": "2026-12-10",
+   "last_date": "2026-12-11",
    "direction": "high",
    "window_years": 3.0
   },
   {
+   "id": "dgs10",
+   "name": "10 års statsrente (USA)",
+   "percentile": 97.4,
+   "value": 4.88,
+   "decimals": 2,
+   "unit": "prosent",
+   "last_date": "2026-12-11",
+   "direction": "high",
+   "window_years": 10.0
+  },
+  {
    "id": "usd",
    "name": "Bred dollarindeks",
-   "percentile": 93.4,
-   "value": 124.5892,
+   "percentile": 94.3,
+   "value": 125.1602,
    "decimals": 2,
    "unit": "indeks",
-   "last_date": "2026-12-04",
+   "last_date": "2026-12-11",
    "direction": "high",
    "window_years": 10.0
   }
  ],
  "regime": {
   "state": "stress",
-  "mean_stress": 88.3,
+  "mean_stress": 89.5,
   "status": "ok"
  },
  "mood": {
-  "score": 18.2,
+  "score": 17.9,
   "label": "extreme_fear",
-  "change_1w": -4.8,
+  "change_1w": -3.2,
   "status": "ok"
  },
  "health": {
@@ -73,7 +73,7 @@
    "MSCI World (ETF-proxy)",
    "MSCI Emerging Markets (ETF-proxy)"
   ],
-  "latest_data_date": "2026-12-14",
-  "oldest_data_date": "2026-12-04"
+  "latest_data_date": "2026-12-15",
+  "oldest_data_date": "2026-12-08"
  }
 }

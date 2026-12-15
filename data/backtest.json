@@ -134,7 +134,7 @@
  "current": {
   "ref_date": "2026-12-11",
   "regime": "stress",
-  "regime_mean": 88.9,
+  "regime_mean": 89.6,
   "rules": {
    "A": [
     {
@@ -226,5 +226,5 @@
   }
  },
  "group": "backtest",
- "generated_at": "2026-12-14T10:00:43+00:00"
+ "generated_at": "2026-12-15T01:19:01+00:00"
 }
