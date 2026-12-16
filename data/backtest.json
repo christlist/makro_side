@@ -14,8 +14,8 @@
  "sample": {
   "n_sectors": 11,
   "n_weeks": 156,
-  "start": "2023-12-22",
-  "end": "2026-12-11",
+  "start": "2023-12-26",
+  "end": "2026-12-15",
   "regime_weeks": {
    "calm": 114,
    "elevated": 22,
@@ -27,31 +27,31 @@
    "id": "A",
    "label": "Stemning under 35 (frykt)",
    "description": "Sektoren har lav stemning.",
-   "n_weeks": 114,
+   "n_weeks": 116,
    "status": "ok",
-   "mean_rel": 3.09,
-   "phase_mean": 3.07,
-   "phase_min": 0.68,
-   "phase_max": 4.6,
+   "mean_rel": 3.1,
+   "phase_mean": 3.08,
+   "phase_min": -0.31,
+   "phase_max": 4.44,
    "phase_n": 9,
-   "boot_lo": 1.94,
-   "boot_hi": 4.51,
-   "hit_rate": 73.7
+   "boot_lo": 2.05,
+   "boot_hi": 4.43,
+   "hit_rate": 74.1
   },
   {
    "id": "B",
    "label": "A og regimet ikke i stress",
    "description": "Frykt i sektoren når samlet regime ikke er stress.",
-   "n_weeks": 100,
+   "n_weeks": 102,
    "status": "ok",
-   "mean_rel": 2.91,
-   "phase_mean": 2.81,
-   "phase_min": 0.53,
-   "phase_max": 4.6,
+   "mean_rel": 3.03,
+   "phase_mean": 2.98,
+   "phase_min": -0.6,
+   "phase_max": 4.67,
    "phase_n": 8,
-   "boot_lo": 1.67,
-   "boot_hi": 4.34,
-   "hit_rate": 70.0
+   "boot_lo": 1.97,
+   "boot_hi": 4.36,
+   "hit_rate": 71.6
   },
   {
    "id": "C",
@@ -59,29 +59,29 @@
    "description": "Frykt i sektoren, men stemningen har steget siste uker.",
    "n_weeks": 45,
    "status": "ok",
-   "mean_rel": 5.51,
-   "phase_mean": 5.69,
-   "phase_min": -0.44,
-   "phase_max": 10.74,
+   "mean_rel": 4.51,
+   "phase_mean": 4.29,
+   "phase_min": -0.88,
+   "phase_max": 9.93,
    "phase_n": 4,
-   "boot_lo": 2.22,
-   "boot_hi": 10.02,
-   "hit_rate": 64.4
+   "boot_lo": 2.05,
+   "boot_hi": 8.09,
+   "hit_rate": 66.7
   },
   {
    "id": "D",
    "label": "A, B og C",
    "description": "Alle tre vilkårene samtidig.",
-   "n_weeks": 37,
+   "n_weeks": 39,
    "status": "ok",
-   "mean_rel": 4.2,
-   "phase_mean": 5.28,
-   "phase_min": 0.88,
-   "phase_max": 8.92,
+   "mean_rel": 3.49,
+   "phase_mean": 3.42,
+   "phase_min": -0.98,
+   "phase_max": 9.93,
    "phase_n": 4,
-   "boot_lo": 1.42,
-   "boot_hi": 7.8,
-   "hit_rate": 59.5
+   "boot_lo": 1.37,
+   "boot_hi": 6.74,
+   "hit_rate": 61.5
   },
   {
    "id": "E",
@@ -102,76 +102,82 @@
    "id": "F",
    "label": "Stemning over 65 (grådighet)",
    "description": "Sektoren har høy stemning.",
-   "n_weeks": 128,
+   "n_weeks": 129,
    "status": "ok",
-   "mean_rel": -1.63,
-   "phase_mean": -1.68,
-   "phase_min": -6.21,
-   "phase_max": 1.12,
+   "mean_rel": -1.86,
+   "phase_mean": -1.98,
+   "phase_min": -6.49,
+   "phase_max": 0.96,
    "phase_n": 10,
-   "boot_lo": -2.84,
-   "boot_hi": -0.72,
-   "hit_rate": 36.7
+   "boot_lo": -2.99,
+   "boot_hi": -0.84,
+   "hit_rate": 34.1
   }
  ],
  "by_regime": [
   {
    "regime": "calm",
-   "n_weeks": 81,
-   "mean_rel": 3.15
+   "n_weeks": 83,
+   "mean_rel": 3.11
   },
   {
    "regime": "elevated",
    "n_weeks": 19,
-   "mean_rel": 1.9
+   "mean_rel": 2.69
   },
   {
    "regime": "stress",
    "n_weeks": 14,
-   "mean_rel": 4.37
+   "mean_rel": 3.63
   }
  ],
  "current": {
-  "ref_date": "2026-12-11",
+  "ref_date": "2026-12-15",
   "regime": "stress",
-  "regime_mean": 89.6,
+  "regime_mean": 92.1,
   "rules": {
    "A": [
     {
      "id": "xlk",
      "name": "Teknologi",
      "symbol": "XLK",
-     "score": 3.6
+     "score": 2.8
     },
     {
      "id": "xlf",
      "name": "Finans",
      "symbol": "XLF",
-     "score": 34.6
+     "score": 31.0
     },
     {
      "id": "xle",
      "name": "Energi",
      "symbol": "XLE",
-     "score": 30.5
+     "score": 26.0
+    },
+    {
+     "id": "xly",
+     "name": "Syklisk forbruk",
+     "symbol": "XLY",
+     "score": 34.9
     },
     {
      "id": "xli",
      "name": "Industri",
      "symbol": "XLI",
-     "score": 24.3
+     "score": 21.7
     },
     {
      "id": "xlb",
      "name": "Materialer",
      "symbol": "XLB",
-     "score": 31.8
+     "score": 24.8
     },
     {
      "id": "xlu",
      "name": "Kraftforsyning",
      "symbol": "XLU",
-     "score": 33.2
+     "score": 34.0
     }
    ],
    "B": [],
@@ -180,7 +186,7 @@
      "id": "xli",
      "name": "Industri",
      "symbol": "XLI",
-     "score": 24.3
+     "score": 21.7
     }
    ],
    "D": [],
@@ -189,42 +195,48 @@
      "id": "xlk",
      "name": "Teknologi",
      "symbol": "XLK",
-     "score": 3.6
+     "score": 2.8
     },
     {
      "id": "xlf",
      "name": "Finans",
      "symbol": "XLF",
-     "score": 34.6
+     "score": 31.0
     },
     {
      "id": "xle",
      "name": "Energi",
      "symbol": "XLE",
-     "score": 30.5
+     "score": 26.0
+    },
+    {
+     "id": "xly",
+     "name": "Syklisk forbruk",
+     "symbol": "XLY",
+     "score": 34.9
     },
     {
      "id": "xli",
      "name": "Industri",
      "symbol": "XLI",
-     "score": 24.3
+     "score": 21.7
     },
     {
      "id": "xlb",
      "name": "Materialer",
      "symbol": "XLB",
-     "score": 31.8
+     "score": 24.8
     },
     {
      "id": "xlu",
      "name": "Kraftforsyning",
      "symbol": "XLU",
-     "score": 33.2
+     "score": 34.0
     }
    ],
    "F": []
   }
  },
  "group": "backtest",
- "generated_at": "2026-12-15T01:19:01+00:00"
+ "generated_at": "2026-12-16T00:15:27+00:00"
 }
