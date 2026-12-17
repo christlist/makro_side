@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-16T00:15:27+00:00",
+ "generated_at": "2026-12-17T02:18:45+00:00",
  "points": [
   {
    "kind": "regime",
-   "text": "Regimet er stress. Snittet av stress-persentilene er 92 av 100, og 0 av 6 indikatorer er grønne."
+   "text": "Regimet er stress. Snittet av stress-persentilene er 91 av 100, og 0 av 6 indikatorer er grønne."
   },
   {
    "kind": "mood",
-   "text": "Stemningen er ekstrem frykt (16 av 100, −6 poeng siste uke)."
+   "text": "Stemningen er ekstrem frykt (19 av 100, −5 poeng siste uke)."
   },
   {
    "kind": "unusual",
-   "text": "Utenfor normalområdet: uvanlig høyt: Høyavkastningsspread (HY OAS) (persentil 98), 10 års statsrente (USA) (persentil 97), Bred dollarindeks (persentil 94), Investment grade spread (IG OAS) (persentil 92)."
+   "text": "Utenfor normalområdet: uvanlig høyt: Høyavkastningsspread (HY OAS) (persentil 98), 10 års statsrente (USA) (persentil 97), Bred dollarindeks (persentil 94), Investment grade spread (IG OAS) (persentil 94)."
   },
   {
    "kind": "equities",
-   "text": "S&P 500 har gitt −8,8 % siste måned og ligger 6,5 % under 200 dagers snitt. 3 av 11 sektorer ligger over 200 dagers snitt."
+   "text": "S&P 500 har gitt −6,0 % siste måned og ligger 5,4 % under 200 dagers snitt. 3 av 11 sektorer ligger over 200 dagers snitt."
   }
  ],
  "unusual": [
@@ -23,21 +23,21 @@
    "id": "hy_oas",
    "name": "Høyavkastningsspread (HY OAS)",
    "percentile": 98.0,
-   "value": 3.85,
+   "value": 3.91,
    "decimals": 2,
    "unit": "prosentpoeng",
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "direction": "high",
    "window_years": 3.0
   },
   {
    "id": "dgs10",
    "name": "10 års statsrente (USA)",
-   "percentile": 97.2,
-   "value": 4.86,
+   "percentile": 97.1,
+   "value": 4.84,
    "decimals": 2,
    "unit": "prosent",
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "direction": "high",
    "window_years": 10.0
   },
@@ -55,24 +55,24 @@
   {
    "id": "ig_oas",
    "name": "Investment grade spread (IG OAS)",
-   "percentile": 91.7,
-   "value": 1.01,
+   "percentile": 93.5,
+   "value": 1.03,
    "decimals": 2,
    "unit": "prosentpoeng",
-   "last_date": "2026-12-14",
+   "last_date": "2026-12-15",
    "direction": "high",
    "window_years": 3.0
   }
  ],
  "regime": {
   "state": "stress",
-  "mean_stress": 91.8,
+  "mean_stress": 91.0,
   "status": "ok"
  },
  "mood": {
-  "score": 15.6,
+  "score": 19.4,
   "label": "extreme_fear",
-  "change_1w": -5.8,
+  "change_1w": -5.0,
   "status": "ok"
  },
  "health": {
@@ -84,7 +84,7 @@
    "MSCI World (ETF-proxy)",
    "MSCI Emerging Markets (ETF-proxy)"
   ],
-  "latest_data_date": "2026-12-15",
-  "oldest_data_date": "2026-12-08"
+  "latest_data_date": "2026-12-17",
+  "oldest_data_date": "2026-12-11"
  }
 }
