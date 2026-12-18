@@ -1,28 +1,28 @@
 {
- "run_at": "2026-12-17T02:18:45+00:00",
+ "run_at": "2026-12-18T01:28:48+00:00",
  "groups": {
   "volatility": {
-   "generated_at": "2026-12-17T02:17:26+00:00",
+   "generated_at": "2026-12-18T01:27:25+00:00",
    "ok": true
   },
   "macro": {
-   "generated_at": "2026-12-17T02:18:22+00:00",
+   "generated_at": "2026-12-18T01:28:21+00:00",
    "ok": true
   },
   "equities": {
-   "generated_at": "2026-12-17T02:18:29+00:00",
+   "generated_at": "2026-12-18T01:28:28+00:00",
    "ok": true
   },
   "mood": {
-   "generated_at": "2026-12-17T02:18:45+00:00",
+   "generated_at": "2026-12-18T01:28:47+00:00",
    "ok": true
   },
   "regime": {
-   "generated_at": "2026-12-17T02:18:29+00:00",
+   "generated_at": "2026-12-18T01:28:28+00:00",
    "ok": true
   },
   "backtest": {
-   "generated_at": "2026-12-17T02:18:45+00:00",
+   "generated_at": "2026-12-18T01:28:48+00:00",
    "ok": true
   }
  },
