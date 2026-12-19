@@ -1,90 +1,53 @@
 {
- "generated_at": "2026-12-18T01:28:48+00:00",
+ "generated_at": "2026-12-19T01:21:07+00:00",
  "points": [
   {
    "kind": "regime",
-   "text": "Regimet er stress. Snittet av stress-persentilene er 90 av 100, og 0 av 6 indikatorer er grønne."
+   "text": "Regimet kan ikke beregnes: Data mangler for for mange indikatorer."
   },
   {
    "kind": "mood",
-   "text": "Stemningen er ekstrem frykt (18 av 100, +3 poeng siste uke)."
+   "text": "Stemningen er frykt (26 av 100, +7 poeng siste uke)."
   },
   {
    "kind": "unusual",
-   "text": "Utenfor normalområdet: uvanlig høyt: Høyavkastningsspread (HY OAS) (persentil 98), 10 års statsrente (USA) (persentil 98), Bred dollarindeks (persentil 94), Investment grade spread (IG OAS) (persentil 93)."
+   "text": "Ingen av volatilitets- og kredittindikatorene ligger utenfor normalområdet (10. til 90. persentil mot 10 år)."
   },
   {
    "kind": "equities",
-   "text": "S&P 500 har gitt −2,0 % siste måned og ligger 2,4 % under 200 dagers snitt. 3 av 11 sektorer ligger over 200 dagers snitt."
+   "text": "S&P 500 har gitt −0,3 % siste måned og ligger 1,1 % under 200 dagers snitt. 6 av 11 sektorer ligger over 200 dagers snitt."
   }
  ],
- "unusual": [
-  {
-   "id": "hy_oas",
-   "name": "Høyavkastningsspread (HY OAS)",
-   "percentile": 97.9,
-   "value": 3.89,
-   "decimals": 2,
-   "unit": "prosentpoeng",
-   "last_date": "2026-12-16",
-   "direction": "high",
-   "window_years": 3.0
-  },
-  {
-   "id": "dgs10",
-   "name": "10 års statsrente (USA)",
-   "percentile": 97.5,
-   "value": 4.9,
-   "decimals": 2,
-   "unit": "prosent",
-   "last_date": "2026-12-16",
-   "direction": "high",
-   "window_years": 10.0
-  },
-  {
-   "id": "usd",
-   "name": "Bred dollarindeks",
-   "percentile": 94.3,
-   "value": 125.1602,
-   "decimals": 2,
-   "unit": "indeks",
-   "last_date": "2026-12-11",
-   "direction": "high",
-   "window_years": 10.0
-  },
-  {
-   "id": "ig_oas",
-   "name": "Investment grade spread (IG OAS)",
-   "percentile": 93.4,
-   "value": 1.03,
-   "decimals": 2,
-   "unit": "prosentpoeng",
-   "last_date": "2026-12-16",
-   "direction": "high",
-   "window_years": 3.0
-  }
- ],
+ "unusual": [],
  "regime": {
-  "state": "stress",
-  "mean_stress": 90.2,
-  "status": "ok"
+  "state": null,
+  "mean_stress": null,
+  "status": "missing"
  },
  "mood": {
-  "score": 18.5,
-  "label": "extreme_fear",
-  "change_1w": 2.6,
+  "score": 26.5,
+  "label": "fear",
+  "change_1w": 6.6,
   "status": "ok"
  },
  "health": {
   "n_total": 28,
-  "n_ok": 28,
-  "missing": [],
+  "n_ok": 21,
+  "missing": [
+   "Høyavkastningsspread (HY OAS)",
+   "Investment grade spread (IG OAS)",
+   "Rentekurve 10 år minus 2 år",
+   "10 års statsrente (USA)",
+   "Bred dollarindeks",
+   "WTI råolje",
+   "Høyavkastningsspread"
+  ],
   "proxies": [
    "Europeisk volatilitet (proxy: realisert vol Euro STOXX 50, 21d)",
    "MSCI World (ETF-proxy)",
    "MSCI Emerging Markets (ETF-proxy)"
   ],
   "latest_data_date": "2026-12-18",
-  "oldest_data_date": "2026-12-11"
+  "oldest_data_date": "2026-12-16"
  }
 }
