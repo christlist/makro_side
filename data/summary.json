@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T01:21:07+00:00",
+ "generated_at": "2026-12-20T00:58:06+00:00",
  "points": [
   {
    "kind": "regime",
@@ -7,7 +7,7 @@
   },
   {
    "kind": "mood",
-   "text": "Stemningen er frykt (26 av 100, +7 poeng siste uke)."
+   "text": "Stemningen er frykt (33 av 100, +13 poeng siste uke)."
   },
   {
    "kind": "unusual",
@@ -15,7 +15,7 @@
   },
   {
    "kind": "equities",
-   "text": "S&P 500 har gitt −0,3 % siste måned og ligger 1,1 % under 200 dagers snitt. 6 av 11 sektorer ligger over 200 dagers snitt."
+   "text": "S&P 500 har gitt −0,3 % siste måned og ligger 1,1 % under 200 dagers snitt. 7 av 11 sektorer ligger over 200 dagers snitt."
   }
  ],
  "unusual": [],
@@ -25,9 +25,9 @@
   "status": "missing"
  },
  "mood": {
-  "score": 26.5,
+  "score": 33.3,
   "label": "fear",
-  "change_1w": 6.6,
+  "change_1w": 13.4,
   "status": "ok"
  },
  "health": {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T01:20:23+00:00",
+ "generated_at": "2026-12-20T00:57:24+00:00",
  "items": [
   {
    "id": "vix",
@@ -7,17 +7,17 @@
    "label": "VIX",
    "direction": "higher_is_stress",
    "status": "ok",
-   "value": 20.38,
+   "value": 17.39,
    "decimals": 2,
    "unit": "indekspunkter",
-   "last_date": "2026-12-17",
+   "last_date": "2026-12-18",
    "stale": false,
-   "percentile_10y": 69.5,
-   "stress_percentile": 69.5,
-   "change_1w": -5.85,
+   "percentile_10y": 52.4,
+   "stress_percentile": 52.4,
+   "change_1w": -5.86,
    "change_kind": "abs",
    "window_years": 10.0,
-   "light": "yellow"
+   "light": "green"
   },
   {
    "id": "vix_vix3m",
@@ -25,17 +25,17 @@
    "label": "VIX/VIX3M (termstruktur)",
    "direction": "higher_is_stress",
    "status": "ok",
-   "value": 0.9259,
+   "value": 0.8571,
    "decimals": 3,
    "unit": "forhold",
-   "last_date": "2026-12-17",
+   "last_date": "2026-12-18",
    "stale": false,
-   "percentile_10y": 70.3,
-   "stress_percentile": 70.3,
-   "change_1w": -0.0895,
+   "percentile_10y": 37.4,
+   "stress_percentile": 37.4,
+   "change_1w": -0.1029,
    "change_kind": "abs",
    "window_years": 10.0,
-   "light": "yellow"
+   "light": "green"
   },
   {
    "id": "hy_oas",
@@ -43,7 +43,7 @@
    "label": "Høyavkastningsspread",
    "direction": "higher_is_stress",
    "status": "missing",
-   "reason": "FRED BAMLH0A0HYM2: SourceError: https://fred.stlouisfed.org/graph/fredgraph.csv: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2015-12-19"
+   "reason": "FRED BAMLH0A0HYM2: SourceError: https://fred.stlouisfed.org/graph/fredgraph.csv: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2015-12-20"
   },
   {
    "id": "ig_oas",
@@ -51,7 +51,7 @@
    "label": "Investment grade spread",
    "direction": "higher_is_stress",
    "status": "missing",
-   "reason": "FRED BAMLC0A0CM: SourceError: https://fred.stlouisfed.org/graph/fredgraph.csv: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2015-12-19"
+   "reason": "FRED BAMLC0A0CM: SourceError: https://fred.stlouisfed.org/graph/fredgraph.csv: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2015-12-20"
   },
   {
    "id": "usd",
@@ -59,7 +59,7 @@
    "label": "Bred dollarindeks",
    "direction": "higher_is_stress",
    "status": "missing",
-   "reason": "FRED DTWEXBGS: SourceError: https://fred.stlouisfed.org/graph/fredgraph.csv: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2015-12-19"
+   "reason": "FRED DTWEXBGS: SourceError: https://fred.stlouisfed.org/graph/fredgraph.csv: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2015-12-20"
   },
   {
    "id": "spx_dist200",
