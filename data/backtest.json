@@ -1,12 +1,208 @@
 {
- "status": "missing",
- "error": "SourceError: Regimet kan ikke rekonstrueres: bare 3 av 6 serier finnes",
- "params": null,
- "sample": null,
- "rules": [],
- "by_regime": [],
- "current": null,
- "group_error": "SourceError: Regimet kan ikke rekonstrueres: bare 3 av 6 serier finnes",
+ "status": "ok",
+ "error": null,
+ "params": {
+  "horizon_weeks": 13,
+  "fear_below": 35,
+  "greed_above": 65,
+  "rise_weeks": 4,
+  "bootstrap_block_weeks": 13,
+  "bootstrap_draws": 5000,
+  "regime_elevated_from": 55,
+  "regime_stress_from": 75
+ },
+ "sample": {
+  "n_sectors": 11,
+  "n_weeks": 156,
+  "start": "2024-01-01",
+  "end": "2026-12-21",
+  "regime_weeks": {
+   "calm": 113,
+   "elevated": 23,
+   "stress": 20
+  }
+ },
+ "rules": [
+  {
+   "id": "A",
+   "label": "Stemning under 35 (frykt)",
+   "description": "Sektoren har lav stemning.",
+   "n_weeks": 114,
+   "status": "ok",
+   "mean_rel": 3.15,
+   "phase_mean": 3.2,
+   "phase_min": 2.09,
+   "phase_max": 5.47,
+   "phase_n": 9,
+   "boot_lo": 1.78,
+   "boot_hi": 4.62,
+   "hit_rate": 76.3
+  },
+  {
+   "id": "B",
+   "label": "A og regimet ikke i stress",
+   "description": "Frykt i sektoren når samlet regime ikke er stress.",
+   "n_weeks": 100,
+   "status": "ok",
+   "mean_rel": 3.04,
+   "phase_mean": 3.04,
+   "phase_min": 1.52,
+   "phase_max": 5.47,
+   "phase_n": 8,
+   "boot_lo": 1.69,
+   "boot_hi": 4.41,
+   "hit_rate": 74.0
+  },
+  {
+   "id": "C",
+   "label": "A og stigende stemning (4 uker)",
+   "description": "Frykt i sektoren, men stemningen har steget siste uker.",
+   "n_weeks": 46,
+   "status": "ok",
+   "mean_rel": 4.68,
+   "phase_mean": 5.04,
+   "phase_min": -1.46,
+   "phase_max": 10.81,
+   "phase_n": 4,
+   "boot_lo": 1.3,
+   "boot_hi": 9.31,
+   "hit_rate": 65.2
+  },
+  {
+   "id": "D",
+   "label": "A, B og C",
+   "description": "Alle tre vilkårene samtidig.",
+   "n_weeks": 39,
+   "status": "ok",
+   "mean_rel": 2.97,
+   "phase_mean": 3.45,
+   "phase_min": -1.46,
+   "phase_max": 11.7,
+   "phase_n": 3,
+   "boot_lo": 0.15,
+   "boot_hi": 7.04,
+   "hit_rate": 59.0
+  },
+  {
+   "id": "E",
+   "label": "A i stressregime",
+   "description": "Frykt i sektoren når samlet regime er stress.",
+   "n_weeks": 14,
+   "status": "too_few",
+   "mean_rel": null,
+   "phase_mean": null,
+   "phase_min": null,
+   "phase_max": null,
+   "phase_n": null,
+   "boot_lo": null,
+   "boot_hi": null,
+   "hit_rate": null
+  },
+  {
+   "id": "F",
+   "label": "Stemning over 65 (grådighet)",
+   "description": "Sektoren har høy stemning.",
+   "n_weeks": 132,
+   "status": "ok",
+   "mean_rel": -1.58,
+   "phase_mean": -1.65,
+   "phase_min": -5.18,
+   "phase_max": 1.0,
+   "phase_n": 10,
+   "boot_lo": -2.82,
+   "boot_hi": -0.51,
+   "hit_rate": 33.3
+  }
+ ],
+ "by_regime": [
+  {
+   "regime": "calm",
+   "n_weeks": 81,
+   "mean_rel": 3.1
+  },
+  {
+   "regime": "elevated",
+   "n_weeks": 19,
+   "mean_rel": 2.76
+  },
+  {
+   "regime": "stress",
+   "n_weeks": 14,
+   "mean_rel": 3.95
+  }
+ ],
+ "current": {
+  "ref_date": "2026-12-21",
+  "regime": "elevated",
+  "regime_mean": 74.9,
+  "rules": {
+   "A": [
+    {
+     "id": "xlk",
+     "name": "Teknologi",
+     "symbol": "XLK",
+     "score": 19.4
+    },
+    {
+     "id": "xlb",
+     "name": "Materialer",
+     "symbol": "XLB",
+     "score": 33.3
+    }
+   ],
+   "B": [
+    {
+     "id": "xlk",
+     "name": "Teknologi",
+     "symbol": "XLK",
+     "score": 19.4
+    },
+    {
+     "id": "xlb",
+     "name": "Materialer",
+     "symbol": "XLB",
+     "score": 33.3
+    }
+   ],
+   "C": [
+    {
+     "id": "xlk",
+     "name": "Teknologi",
+     "symbol": "XLK",
+     "score": 19.4
+    },
+    {
+     "id": "xlb",
+     "name": "Materialer",
+     "symbol": "XLB",
+     "score": 33.3
+    }
+   ],
+   "D": [
+    {
+     "id": "xlk",
+     "name": "Teknologi",
+     "symbol": "XLK",
+     "score": 19.4
+    },
+    {
+     "id": "xlb",
+     "name": "Materialer",
+     "symbol": "XLB",
+     "score": 33.3
+    }
+   ],
+   "E": [],
+   "F": [
+    {
+     "id": "xlre",
+     "name": "Eiendom",
+     "symbol": "XLRE",
+     "score": 71.8
+    }
+   ]
+  }
+ },
  "group": "backtest",
- "generated_at": "2026-12-21T01:18:40+00:00"
+ "generated_at": "2026-12-22T03:16:41+00:00"
 }
