@@ -18,7 +18,7 @@
    "last_date": "2026-12-21",
    "last_value": 17.0,
    "stale": false,
-   "age_days": 1,
+   "age_days": 2,
    "percentile_10y": 49.1,
    "level": "normal",
    "window_start": "2016-12-22",
@@ -2131,23 +2131,23 @@
    "error": null,
    "source": "CBOE VIX3M_History.csv",
    "proxy": false,
-   "last_date": "2026-12-21",
-   "last_value": 19.89,
+   "last_date": "2026-12-22",
+   "last_value": 20.13,
    "stale": false,
    "age_days": 1,
-   "percentile_10y": 52.5,
+   "percentile_10y": 54.7,
    "level": "normal",
-   "window_start": "2016-12-22",
+   "window_start": "2016-12-23",
    "window_years": 10.0,
    "n_obs": 2512,
    "bands": {
     "p10": 14.432,
-    "p25": 16.085,
-    "p50": 19.555,
+    "p25": 16.09,
+    "p50": 19.565,
     "p75": 23.7425,
     "p90": 29.109
    },
-   "change_1w": -5.17,
+   "change_1w": -5.7,
    "change_kind": "abs",
    "series": [
     [
@@ -4227,8 +4227,8 @@
      20.29
     ],
     [
-     "2026-12-21",
-     19.89
+     "2026-12-22",
+     20.13
     ]
    ]
   },
@@ -4247,23 +4247,23 @@
    "error": null,
    "source": "CBOE VVIX_History.csv",
    "proxy": false,
-   "last_date": "2026-12-21",
-   "last_value": 87.38,
+   "last_date": "2026-12-22",
+   "last_value": 87.35,
    "stale": false,
    "age_days": 1,
-   "percentile_10y": 22.1,
+   "percentile_10y": 22.0,
    "level": "low",
-   "window_start": "2016-12-22",
+   "window_start": "2016-12-23",
    "window_years": 10.0,
    "n_obs": 2512,
    "bands": {
     "p10": 82.87,
-    "p25": 88.275,
+    "p25": 88.2575,
     "p50": 97.165,
     "p75": 109.6125,
     "p90": 120.569
    },
-   "change_1w": -17.71,
+   "change_1w": -18.47,
    "change_kind": "abs",
    "series": [
     [
@@ -6343,8 +6343,8 @@
      87.58
     ],
     [
-     "2026-12-21",
-     87.38
+     "2026-12-22",
+     87.35
     ]
    ]
   },
@@ -6366,7 +6366,7 @@
    "last_date": "2026-12-21",
    "last_value": 150.7,
    "stale": false,
-   "age_days": 1,
+   "age_days": 2,
    "percentile_10y": 87.1,
    "level": "high",
    "window_start": "2016-12-22",
@@ -8482,7 +8482,7 @@
    "last_date": "2026-12-21",
    "last_value": 18.3575,
    "stale": false,
-   "age_days": 1,
+   "age_days": 2,
    "percentile_10y": 75.9,
    "level": "high",
    "window_start": "2016-12-22",
@@ -10599,7 +10599,7 @@
    "last_date": "2026-12-21",
    "last_value": 0.8547,
    "stale": false,
-   "age_days": 1,
+   "age_days": 2,
    "percentile_10y": 35.9,
    "level": "normal",
    "window_start": "2016-12-22",
@@ -12701,6 +12701,6 @@
   }
  },
  "group": "volatility",
- "generated_at": "2026-12-22T03:16:25+00:00",
+ "generated_at": "2026-12-23T02:10:14+00:00",
  "missing": []
 }
