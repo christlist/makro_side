@@ -18,8 +18,8 @@
   "end": "2026-12-21",
   "regime_weeks": {
    "calm": 113,
-   "elevated": 23,
-   "stress": 20
+   "elevated": 22,
+   "stress": 21
   }
  },
  "rules": [
@@ -133,8 +133,8 @@
  ],
  "current": {
   "ref_date": "2026-12-21",
-  "regime": "elevated",
-  "regime_mean": 74.8,
+  "regime": "stress",
+  "regime_mean": 75.3,
   "rules": {
    "A": [
     {
@@ -150,20 +150,7 @@
      "score": 33.3
     }
    ],
-   "B": [
-    {
-     "id": "xlk",
-     "name": "Teknologi",
-     "symbol": "XLK",
-     "score": 19.4
-    },
-    {
-     "id": "xlb",
-     "name": "Materialer",
-     "symbol": "XLB",
-     "score": 33.3
-    }
-   ],
+   "B": [],
    "C": [
     {
      "id": "xlk",
@@ -178,7 +165,8 @@
      "score": 33.3
     }
    ],
-   "D": [
+   "D": [],
+   "E": [
     {
      "id": "xlk",
      "name": "Teknologi",
@@ -192,7 +180,6 @@
      "score": 33.3
     }
    ],
-   "E": [],
    "F": [
     {
      "id": "xlre",
@@ -204,5 +191,5 @@
   }
  },
  "group": "backtest",
- "generated_at": "2026-12-23T02:10:31+00:00"
+ "generated_at": "2026-12-23T06:46:30+00:00"
 }
