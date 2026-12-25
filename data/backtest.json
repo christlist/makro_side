@@ -14,8 +14,8 @@
  "sample": {
   "n_sectors": 11,
   "n_weeks": 156,
-  "start": "2024-01-02",
-  "end": "2026-12-22",
+  "start": "2024-01-03",
+  "end": "2026-12-23",
   "regime_weeks": {
    "calm": 113,
    "elevated": 22,
@@ -27,61 +27,61 @@
    "id": "A",
    "label": "Stemning under 35 (frykt)",
    "description": "Sektoren har lav stemning.",
-   "n_weeks": 116,
+   "n_weeks": 117,
    "status": "ok",
-   "mean_rel": 3.12,
-   "phase_mean": 3.09,
-   "phase_min": -0.31,
-   "phase_max": 4.44,
+   "mean_rel": 3.07,
+   "phase_mean": 3.07,
+   "phase_min": 0.78,
+   "phase_max": 4.94,
    "phase_n": 9,
-   "boot_lo": 1.99,
-   "boot_hi": 4.36,
-   "hit_rate": 75.0
+   "boot_lo": 2.07,
+   "boot_hi": 4.11,
+   "hit_rate": 76.9
   },
   {
    "id": "B",
    "label": "A og regimet ikke i stress",
    "description": "Frykt i sektoren når samlet regime ikke er stress.",
-   "n_weeks": 102,
+   "n_weeks": 103,
    "status": "ok",
-   "mean_rel": 3.07,
-   "phase_mean": 3.02,
-   "phase_min": -0.6,
-   "phase_max": 4.67,
+   "mean_rel": 3.01,
+   "phase_mean": 2.99,
+   "phase_min": 0.71,
+   "phase_max": 5.2,
    "phase_n": 8,
-   "boot_lo": 1.92,
-   "boot_hi": 4.31,
-   "hit_rate": 72.5
+   "boot_lo": 1.97,
+   "boot_hi": 4.08,
+   "hit_rate": 74.8
   },
   {
    "id": "C",
    "label": "A og stigende stemning (4 uker)",
    "description": "Frykt i sektoren, men stemningen har steget siste uker.",
-   "n_weeks": 45,
+   "n_weeks": 51,
    "status": "ok",
-   "mean_rel": 4.51,
-   "phase_mean": 4.29,
-   "phase_min": -0.88,
-   "phase_max": 9.93,
-   "phase_n": 4,
-   "boot_lo": 1.94,
-   "boot_hi": 8.01,
-   "hit_rate": 66.7
+   "mean_rel": 5.91,
+   "phase_mean": 6.12,
+   "phase_min": 0.06,
+   "phase_max": 14.89,
+   "phase_n": 5,
+   "boot_lo": 3.34,
+   "boot_hi": 10.09,
+   "hit_rate": 78.4
   },
   {
    "id": "D",
    "label": "A, B og C",
    "description": "Alle tre vilkårene samtidig.",
-   "n_weeks": 39,
+   "n_weeks": 46,
    "status": "ok",
-   "mean_rel": 3.49,
-   "phase_mean": 3.42,
-   "phase_min": -0.98,
-   "phase_max": 9.93,
+   "mean_rel": 5.31,
+   "phase_mean": 5.76,
+   "phase_min": 0.06,
+   "phase_max": 14.89,
    "phase_n": 4,
-   "boot_lo": 1.27,
-   "boot_hi": 6.55,
-   "hit_rate": 61.5
+   "boot_lo": 2.91,
+   "boot_hi": 9.31,
+   "hit_rate": 76.1
   },
   {
    "id": "E",
@@ -102,46 +102,46 @@
    "id": "F",
    "label": "Stemning over 65 (grådighet)",
    "description": "Sektoren har høy stemning.",
-   "n_weeks": 129,
+   "n_weeks": 126,
    "status": "ok",
-   "mean_rel": -2.0,
-   "phase_mean": -2.12,
-   "phase_min": -6.49,
-   "phase_max": 0.96,
+   "mean_rel": -1.68,
+   "phase_mean": -1.84,
+   "phase_min": -8.32,
+   "phase_max": 1.49,
    "phase_n": 10,
-   "boot_lo": -3.0,
-   "boot_hi": -0.85,
-   "hit_rate": 33.3
+   "boot_lo": -2.62,
+   "boot_hi": -0.59,
+   "hit_rate": 38.9
   }
  ],
  "by_regime": [
   {
    "regime": "calm",
-   "n_weeks": 83,
-   "mean_rel": 3.16
+   "n_weeks": 84,
+   "mean_rel": 2.94
   },
   {
    "regime": "elevated",
    "n_weeks": 19,
-   "mean_rel": 2.69
+   "mean_rel": 3.29
   },
   {
    "regime": "stress",
    "n_weeks": 14,
-   "mean_rel": 3.43
+   "mean_rel": 3.57
   }
  ],
  "current": {
-  "ref_date": "2026-12-22",
+  "ref_date": "2026-12-23",
   "regime": "stress",
-  "regime_mean": 76.4,
+  "regime_mean": 75.5,
   "rules": {
    "A": [
     {
      "id": "xlk",
      "name": "Teknologi",
      "symbol": "XLK",
-     "score": 23.5
+     "score": 16.4
     }
    ],
    "B": [],
@@ -150,7 +150,7 @@
      "id": "xlk",
      "name": "Teknologi",
      "symbol": "XLK",
-     "score": 23.5
+     "score": 16.4
     }
    ],
    "D": [],
@@ -159,7 +159,7 @@
      "id": "xlk",
      "name": "Teknologi",
      "symbol": "XLK",
-     "score": 23.5
+     "score": 16.4
     }
    ],
    "F": [
@@ -167,11 +167,17 @@
      "id": "xlre",
      "name": "Eiendom",
      "symbol": "XLRE",
-     "score": 77.3
+     "score": 80.1
+    },
+    {
+     "id": "xlc",
+     "name": "Kommunikasjon",
+     "symbol": "XLC",
+     "score": 66.2
     }
    ]
   }
  },
  "group": "backtest",
- "generated_at": "2026-12-24T02:26:54+00:00"
+ "generated_at": "2026-12-25T02:26:55+00:00"
 }
