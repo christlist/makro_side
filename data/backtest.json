@@ -14,12 +14,12 @@
  "sample": {
   "n_sectors": 11,
   "n_weeks": 156,
-  "start": "2024-01-03",
-  "end": "2026-12-23",
+  "start": "2024-01-04",
+  "end": "2026-12-24",
   "regime_weeks": {
    "calm": 113,
-   "elevated": 22,
-   "stress": 21
+   "elevated": 23,
+   "stress": 20
   }
  },
  "rules": [
@@ -29,14 +29,14 @@
    "description": "Sektoren har lav stemning.",
    "n_weeks": 117,
    "status": "ok",
-   "mean_rel": 3.07,
-   "phase_mean": 3.07,
-   "phase_min": 0.78,
-   "phase_max": 4.94,
+   "mean_rel": 3.09,
+   "phase_mean": 3.09,
+   "phase_min": 1.56,
+   "phase_max": 4.28,
    "phase_n": 9,
-   "boot_lo": 2.07,
-   "boot_hi": 4.11,
-   "hit_rate": 76.9
+   "boot_lo": 2.02,
+   "boot_hi": 4.26,
+   "hit_rate": 77.8
   },
   {
    "id": "B",
@@ -44,44 +44,44 @@
    "description": "Frykt i sektoren når samlet regime ikke er stress.",
    "n_weeks": 103,
    "status": "ok",
-   "mean_rel": 3.01,
-   "phase_mean": 2.99,
-   "phase_min": 0.71,
-   "phase_max": 5.2,
+   "mean_rel": 2.99,
+   "phase_mean": 2.96,
+   "phase_min": 1.35,
+   "phase_max": 4.21,
    "phase_n": 8,
-   "boot_lo": 1.97,
-   "boot_hi": 4.08,
-   "hit_rate": 74.8
+   "boot_lo": 1.82,
+   "boot_hi": 4.27,
+   "hit_rate": 75.7
   },
   {
    "id": "C",
    "label": "A og stigende stemning (4 uker)",
    "description": "Frykt i sektoren, men stemningen har steget siste uker.",
-   "n_weeks": 51,
+   "n_weeks": 44,
    "status": "ok",
-   "mean_rel": 5.91,
-   "phase_mean": 6.12,
-   "phase_min": 0.06,
-   "phase_max": 14.89,
-   "phase_n": 5,
-   "boot_lo": 3.34,
-   "boot_hi": 10.09,
-   "hit_rate": 78.4
+   "mean_rel": 5.97,
+   "phase_mean": 6.5,
+   "phase_min": -0.69,
+   "phase_max": 13.2,
+   "phase_n": 4,
+   "boot_lo": 3.17,
+   "boot_hi": 10.56,
+   "hit_rate": 70.5
   },
   {
    "id": "D",
    "label": "A, B og C",
    "description": "Alle tre vilkårene samtidig.",
-   "n_weeks": 46,
+   "n_weeks": 39,
    "status": "ok",
-   "mean_rel": 5.31,
-   "phase_mean": 5.76,
-   "phase_min": 0.06,
-   "phase_max": 14.89,
+   "mean_rel": 5.39,
+   "phase_mean": 6.28,
+   "phase_min": -0.69,
+   "phase_max": 11.64,
    "phase_n": 4,
-   "boot_lo": 2.91,
-   "boot_hi": 9.31,
-   "hit_rate": 76.1
+   "boot_lo": 2.88,
+   "boot_hi": 9.57,
+   "hit_rate": 66.7
   },
   {
    "id": "E",
@@ -102,82 +102,89 @@
    "id": "F",
    "label": "Stemning over 65 (grådighet)",
    "description": "Sektoren har høy stemning.",
-   "n_weeks": 126,
+   "n_weeks": 129,
    "status": "ok",
-   "mean_rel": -1.68,
-   "phase_mean": -1.84,
-   "phase_min": -8.32,
-   "phase_max": 1.49,
+   "mean_rel": -1.88,
+   "phase_mean": -1.93,
+   "phase_min": -7.15,
+   "phase_max": 0.76,
    "phase_n": 10,
-   "boot_lo": -2.62,
-   "boot_hi": -0.59,
-   "hit_rate": 38.9
+   "boot_lo": -2.9,
+   "boot_hi": -0.96,
+   "hit_rate": 32.6
   }
  ],
  "by_regime": [
   {
    "regime": "calm",
    "n_weeks": 84,
-   "mean_rel": 2.94
+   "mean_rel": 2.95
   },
   {
    "regime": "elevated",
    "n_weeks": 19,
-   "mean_rel": 3.29
+   "mean_rel": 3.18
   },
   {
    "regime": "stress",
    "n_weeks": 14,
-   "mean_rel": 3.57
+   "mean_rel": 3.86
   }
  ],
  "current": {
-  "ref_date": "2026-12-23",
-  "regime": "stress",
-  "regime_mean": 75.5,
+  "ref_date": "2026-12-24",
+  "regime": "elevated",
+  "regime_mean": 65.1,
   "rules": {
    "A": [
     {
      "id": "xlk",
      "name": "Teknologi",
      "symbol": "XLK",
-     "score": 16.4
+     "score": 22.4
     }
    ],
-   "B": [],
+   "B": [
+    {
+     "id": "xlk",
+     "name": "Teknologi",
+     "symbol": "XLK",
+     "score": 22.4
+    }
+   ],
    "C": [
     {
      "id": "xlk",
      "name": "Teknologi",
      "symbol": "XLK",
-     "score": 16.4
+     "score": 22.4
     }
    ],
-   "D": [],
-   "E": [
+   "D": [
     {
      "id": "xlk",
      "name": "Teknologi",
      "symbol": "XLK",
-     "score": 16.4
+     "score": 22.4
     }
    ],
+   "E": [],
    "F": [
     {
      "id": "xlre",
      "name": "Eiendom",
      "symbol": "XLRE",
-     "score": 80.1
+     "score": 84.3
     },
     {
      "id": "xlc",
      "name": "Kommunikasjon",
      "symbol": "XLC",
-     "score": 66.2
+     "score": 70.8
     }
    ]
   }
  },
  "group": "backtest",
- "generated_at": "2026-12-25T02:26:55+00:00"
+ "generated_at": "2026-12-26T02:14:45+00:00"
 }
