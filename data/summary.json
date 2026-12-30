@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T04:12:49+00:00",
+ "generated_at": "2026-12-30T02:38:12+00:00",
  "points": [
   {
    "kind": "regime",
@@ -7,15 +7,15 @@
   },
   {
    "kind": "mood",
-   "text": "Stemningen er frykt (35 av 100, +1 poeng siste uke). Komponentene spriker: VIX/VIX3M peker mot grådighet, SKEW mot frykt."
+   "text": "Stemningen er frykt (35 av 100, +4 poeng siste uke). Komponentene spriker: VIX/VIX3M peker mot grådighet, Høyavkastningsspread mot frykt."
   },
   {
    "kind": "unusual",
-   "text": "Utenfor normalområdet: uvanlig høyt: 10 års statsrente (USA) (persentil 99), Bred dollarindeks (persentil 94), SKEW (persentil 92), Høyavkastningsspread (HY OAS) (persentil 92); uvanlig lavt: VVIX (persentil 3)."
+   "text": "Utenfor normalområdet: uvanlig høyt: 10 års statsrente (USA) (persentil 99), Bred dollarindeks (persentil 94), Høyavkastningsspread (HY OAS) (persentil 91); uvanlig lavt: VVIX (persentil 6)."
   },
   {
    "kind": "equities",
-   "text": "S&P 500 har gitt +1,7 % siste måned og ligger 0,3 % over 200 dagers snitt. 8 av 11 sektorer ligger over 200 dagers snitt."
+   "text": "S&P 500 har gitt +1,3 % siste måned og ligger 0,1 % under 200 dagers snitt. 8 av 11 sektorer ligger over 200 dagers snitt."
   }
  ],
  "unusual": [
@@ -26,19 +26,8 @@
    "value": 5.04,
    "decimals": 2,
    "unit": "prosent",
-   "last_date": "2026-12-24",
-   "direction": "high",
-   "window_years": 10.0
-  },
-  {
-   "id": "vvix",
-   "name": "VVIX",
-   "percentile": 3.3,
-   "value": 78.61,
-   "decimals": 1,
-   "unit": "indekspunkter",
    "last_date": "2026-12-28",
-   "direction": "low",
+   "direction": "high",
    "window_years": 10.0
   },
   {
@@ -53,37 +42,37 @@
    "window_years": 10.0
   },
   {
-   "id": "skew",
-   "name": "SKEW",
-   "percentile": 91.9,
-   "value": 153.73,
+   "id": "vvix",
+   "name": "VVIX",
+   "percentile": 6.5,
+   "value": 81.0,
    "decimals": 1,
    "unit": "indekspunkter",
-   "last_date": "2026-12-28",
-   "direction": "high",
+   "last_date": "2026-12-29",
+   "direction": "low",
    "window_years": 10.0
   },
   {
    "id": "hy_oas",
    "name": "Høyavkastningsspread (HY OAS)",
-   "percentile": 91.5,
-   "value": 3.53,
+   "percentile": 91.1,
+   "value": 3.52,
    "decimals": 2,
    "unit": "prosentpoeng",
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-28",
    "direction": "high",
    "window_years": 3.0
   }
  ],
  "regime": {
   "state": "elevated",
-  "mean_stress": 69.1,
+  "mean_stress": 69.0,
   "status": "ok"
  },
  "mood": {
   "score": 35.0,
   "label": "fear",
-  "change_1w": 0.6,
+  "change_1w": 4.4,
   "status": "ok"
  },
  "health": {
@@ -95,7 +84,7 @@
    "MSCI World (ETF-proxy)",
    "MSCI Emerging Markets (ETF-proxy)"
   ],
-  "latest_data_date": "2026-12-29",
+  "latest_data_date": "2026-12-30",
   "oldest_data_date": "2026-12-21"
  }
 }
