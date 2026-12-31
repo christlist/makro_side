@@ -134,7 +134,7 @@
  "current": {
   "ref_date": "2026-12-29",
   "regime": "elevated",
-  "regime_mean": 65.8,
+  "regime_mean": 70.2,
   "rules": {
    "A": [
     {
@@ -180,5 +180,5 @@
   }
  },
  "group": "backtest",
- "generated_at": "2026-12-30T02:38:12+00:00"
+ "generated_at": "2026-12-31T02:30:13+00:00"
 }
