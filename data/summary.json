@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-31T02:30:13+00:00",
+ "generated_at": "2027-01-01T02:39:38+00:00",
  "points": [
   {
    "kind": "regime",
-   "text": "Regimet er forhøyet. Snittet av stress-persentilene er 69 av 100, og 2 av 6 indikatorer er grønne."
+   "text": "Regimet er stress. Snittet av stress-persentilene er 78 av 100, og 2 av 6 indikatorer er grønne."
   },
   {
    "kind": "mood",
-   "text": "Stemningen er frykt (36 av 100, −0 poeng siste uke). Komponentene spriker: VIX/VIX3M peker mot grådighet, Høyavkastningsspread mot frykt."
+   "text": "Stemningen er frykt (27 av 100, −13 poeng siste uke)."
   },
   {
    "kind": "unusual",
-   "text": "Utenfor normalområdet: uvanlig høyt: 10 års statsrente (USA) (persentil 99), Bred dollarindeks (persentil 94), Høyavkastningsspread (HY OAS) (persentil 91)."
+   "text": "Utenfor normalområdet: uvanlig høyt: 10 års statsrente (USA) (persentil 99), Bred dollarindeks (persentil 94), Høyavkastningsspread (HY OAS) (persentil 93)."
   },
   {
    "kind": "equities",
-   "text": "S&P 500 har gitt −0,2 % siste måned og ligger 1,0 % under 200 dagers snitt. 8 av 11 sektorer ligger over 200 dagers snitt."
+   "text": "S&P 500 har gitt −1,1 % siste måned og ligger 1,9 % under 200 dagers snitt. 7 av 11 sektorer ligger over 200 dagers snitt."
   }
  ],
  "unusual": [
   {
    "id": "dgs10",
    "name": "10 års statsrente (USA)",
-   "percentile": 98.9,
-   "value": 5.07,
+   "percentile": 98.8,
+   "value": 5.06,
    "decimals": 2,
    "unit": "prosent",
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "direction": "high",
    "window_years": 10.0
   },
@@ -44,24 +44,24 @@
   {
    "id": "hy_oas",
    "name": "Høyavkastningsspread (HY OAS)",
-   "percentile": 90.6,
-   "value": 3.51,
+   "percentile": 92.7,
+   "value": 3.56,
    "decimals": 2,
    "unit": "prosentpoeng",
-   "last_date": "2026-12-29",
+   "last_date": "2026-12-30",
    "direction": "high",
    "window_years": 3.0
   }
  ],
  "regime": {
-  "state": "elevated",
-  "mean_stress": 69.3,
+  "state": "stress",
+  "mean_stress": 77.8,
   "status": "ok"
  },
  "mood": {
-  "score": 35.6,
+  "score": 27.1,
   "label": "fear",
-  "change_1w": -0.5,
+  "change_1w": -12.8,
   "status": "ok"
  },
  "health": {
@@ -73,7 +73,7 @@
    "MSCI World (ETF-proxy)",
    "MSCI Emerging Markets (ETF-proxy)"
   ],
-  "latest_data_date": "2026-12-30",
+  "latest_data_date": "2026-12-31",
   "oldest_data_date": "2026-12-24"
  }
 }
